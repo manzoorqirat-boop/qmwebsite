@@ -24,19 +24,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 
-<style>
-  .pp{max-width:820px;margin:0 auto;}
-  .pp h2{font-size:30px;margin:34px 0 12px;}
-  .pp h2:first-child{margin-top:0;}
-  .pp p{font-size:15.5px;line-height:1.75;color:var(--text);}
-  .pp ul.fl{list-style:none;display:grid;gap:12px;margin-top:6px;}
-  .pp ul.fl li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:14.5px;line-height:1.6;color:var(--muted);}
-  .pp ul.fl li b{color:var(--ink);}
-  .pp .price{display:inline-block;background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:12px 18px;font-size:15px;}
-  .pp .back{display:block;margin-top:30px;font-size:14px;color:var(--emerald);font-weight:600;}
-</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header>
   <div class="wrap">
@@ -60,38 +50,55 @@
 <section class="pagehead">
   <div class="hero-grid"></div>
   <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / <a href="products.html">Products</a> / Nidan</div>
     <div class="kicker" style="color:var(--gold-light);"><span class="rule"></span>Diagnostics · Healthcare</div>
     <h1>Nidan</h1>
     <p>From sample to report, without the paperwork.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="main">
   <div class="wrap">
-    <div class="pp">
-      <h2>Who it's for</h2>
-      <p>Pathology labs, diagnostic centres and lab chains with several collection centres.</p>
-      <h2>The problem it solves</h2>
-      <p>Labs lose time matching samples to patients, chasing home collections and typing reports. Nidan tracks every sample from collection to report and keeps patient records, billing and home collection in one system.</p>
-      <h2>Key features</h2>
-      <ul class="fl">
-        <li><b>Patient and family records:</b> register a patient once and link family members.</li>
-        <li><b>Structured test catalogue:</b> your tests, panels and prices in one list.</li>
-        <li><b>Sample collection and tracking:</b> know where every sample is.</li>
-        <li><b>Home-collection scheduling:</b> assign and track home visits.</li>
-        <li><b>Lab reports and billing:</b> create reports and bills from the same visit.</li>
-        <li><b>Notifications and staff management:</b> keep patients and staff updated.</li>
-        <li><b>Several centres, one view:</b> manage all your centres together.</li>
-      </ul>
-      <h2>Pricing</h2>
-      <p class="price">Ask for price</p>
-      <a href="products.html" class="back">← All products</a>
+    <div class="pd">
+      <div>
+        <h2 data-r>Who it's for</h2>
+        <p data-r>Pathology labs, diagnostic centres and lab chains with several collection centres.</p>
+        <h2 data-r>The problem it solves</h2>
+        <p data-r>Labs lose time matching samples to patients, chasing home collections and typing reports. Nidan tracks every sample from collection to report and keeps patient records, billing and home collection in one system.</p>
+        <h2 data-r>Key features</h2>
+        <div class="fgrid">
+          <div class="fcard" data-r><span class="num">01</span><h3>Patient and family records</h3><p>Register a patient once and link family members.</p></div>
+          <div class="fcard" data-r><span class="num">02</span><h3>Structured test catalogue</h3><p>Your tests, panels and prices in one list.</p></div>
+          <div class="fcard" data-r><span class="num">03</span><h3>Sample collection and tracking</h3><p>Know where every sample is.</p></div>
+          <div class="fcard" data-r><span class="num">04</span><h3>Home-collection scheduling</h3><p>Assign and track home visits.</p></div>
+          <div class="fcard" data-r><span class="num">05</span><h3>Lab reports and billing</h3><p>Create reports and bills from the same visit.</p></div>
+          <div class="fcard" data-r><span class="num">06</span><h3>Notifications and staff management</h3><p>Keep patients and staff updated.</p></div>
+          <div class="fcard" data-r><span class="num">07</span><h3>Several centres, one view</h3><p>Manage all your centres together.</p></div>
+        </div>
+      </div>
+      <aside>
+        <div class="sidecard">
+          <div class="lbl">Pricing</div>
+          <div class="price">Ask for price</div>
+          <p>See Nidan with your test list.</p>
+          <a href="contact.html" class="btn btn-gold">Request a demo →</a>
+          <div class="sep"></div>
+          <ul><li>Cloud-hosted, nothing to install</li><li>Role-based access</li><li>Audit trails</li></ul>
+        </div>
+      </aside>
     </div>
 
-    <div class="cta-band" style="margin-top:46px;">
-      <h2>See Nidan in action</h2>
-      <p>See Nidan with your test list.</p>
-      <a href="contact.html" class="btn btn-gold">Request a demo →</a>
+    <div class="other" data-r>
+      <h2>Other QMSofts products</h2>
+      <div class="chips">
+        <a href="qmh.html">QMH</a>
+        <a href="dawa.html">Dawa</a>
+        <a href="school-os.html">QMSoft School OS</a>
+        <a href="restel.html">Restel</a>
+        <a href="swad.html">Swad</a>
+        <a href="qmo.html">QMO</a>
+        <a href="qmfg.html">QMfg</a>
+      </div>
     </div>
   </div>
 </section>
@@ -133,5 +140,6 @@
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>
