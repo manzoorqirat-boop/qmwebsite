@@ -9,7 +9,8 @@ site at **qmsofts.com** (see `CNAME`), suitable for GitHub Pages or any static h
 | File | Purpose |
 |------|---------|
 | `index.html` | Home — hero, product grid, foundation/values, CTA |
-| `products.html` | Full product catalogue, one detailed block per product |
+| `products.html` | Full product catalogue, one detailed block per product, each linking to its own page |
+| `school-os.html`, `dawa.html`, `restel.html`, `swad.html`, `nidan.html`, `qmh.html`, `qmo.html`, `qmfg.html` | One page per product (pricing shows "Ask for price" until real prices are added) |
 | `about.html` | Studio story, principles, industries served |
 | `contact.html` | Demo-request form with industry picker |
 | `styles.css` | Shared theme (CSS variables: `--ink`, `--gold`, `--emerald`, …) |

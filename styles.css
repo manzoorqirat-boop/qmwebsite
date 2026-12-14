@@ -101,6 +101,8 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif;color:var(--ink);font-weight:600
 .prod h3{font-size:27px;margin-bottom:9px;}
 .prod p{font-size:14px;color:var(--muted);line-height:1.65;}
 .prod ul{margin-top:14px;list-style:none;display:flex;flex-wrap:wrap;gap:8px;}
+.prod h3 a:hover{color:var(--emerald);}
+.prod .more{display:inline-block;margin-top:16px;font-size:14px;font-weight:600;color:var(--emerald);}
 .prod li{font-size:12px;color:var(--text);background:var(--paper2);border:1px solid var(--line);padding:5px 11px;border-radius:20px;}
 
 /* ---------- Feature/value cards ---------- */
