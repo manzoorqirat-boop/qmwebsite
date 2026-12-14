@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header>
   <div class="wrap">
@@ -49,10 +50,10 @@
 <section class="hero">
   <div class="hero-grid"></div>
   <div class="wrap">
-    <div class="hero-inner">
-      <div class="kicker reveal d1"><span class="rule"></span>Smart software for every business</div>
+    <div class="hero-layout"><div class="hero-inner">
+      <div class="kicker reveal d1" style="color:var(--gold-light);"><span class="rule"></span>Smart software for every business</div>
       <h1 class="reveal d2">One software house.<br><em>Eight industries.</em></h1>
-      <p class="reveal d3">QMSofts builds AI-powered, cloud-hosted management platforms for the businesses that run your town — schools, pharmacies, hotels, restaurants, diagnostic labs, hospitals, distributors and factories. Purpose-built, multi-tenant, and ready the day you sign up.</p>
+      <p class="sub reveal d3">QMSofts builds AI-powered, cloud-hosted management platforms for the businesses that run your town — schools, pharmacies, hotels, restaurants, diagnostic labs, hospitals, distributors and factories. Purpose-built, multi-tenant, and ready the day you sign up.</p>
       <div class="hero-actions reveal d4">
         <a href="products.html" class="btn btn-gold">Explore our products →</a>
         <a href="contact.html" class="btn btn-ghost">Book a demo</a>
@@ -62,6 +63,12 @@
         <div class="s"><div class="n">100%</div><div class="l">Cloud-hosted</div></div>
         <div class="s"><div class="n">AI</div><div class="l">Built-in</div></div>
         <div class="s"><div class="n">Multi-tenant</div><div class="l">By design</div></div>
+      </div>
+    </div>
+      <div class="hero-visual reveal d4" aria-hidden="true">
+        <div class="glass g1"><div class="gt">Patient journey</div><div class="gv">OPD → IPD → Discharge</div><div class="gs">One bill, built as care happens</div><div class="bar"><i style="width:78%"></i></div></div>
+        <div class="glass g2"><div class="gt">Expiry bands</div><div class="gv">Never sell an expired strip</div><div class="gs">This month · next month · 3 months</div><div class="dots"><i></i><i></i><i></i></div></div>
+        <div class="glass g3"><div class="gt">Table to kitchen</div><div class="gv">Orders, GST bills, day close</div><div class="gs">From QR order to locked sales</div><div class="bar"><i style="width:58%"></i></div></div>
       </div>
     </div>
   </div>
@@ -77,63 +84,71 @@
 </div>
 
 <!-- PRODUCTS -->
-<section class="section">
+<section id="main" class="section">
   <div class="wrap">
     <div class="kicker"><span class="rule"></span>Our Products</div>
     <h2>Built for the way each business actually works.</h2>
     <p class="lead">Not one bloated suite stretched across every industry — eight focused platforms, each shaped around a real workflow, sharing the same secure cloud foundation.</p>
 
     <div class="prod-grid">
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">S</span>
         <span class="tag">Education</span>
         <h3><a href="school-os.html">QMSoft School OS</a></h3>
         <p>Run an entire school from one screen — admissions, attendance, exams &amp; report cards, fees, payroll and staff — bilingual in English &amp; Hindi.</p>
         <ul><li>Attendance</li><li>Exams</li><li>Fees</li><li>Payroll</li></ul>
         <a class="more" href="school-os.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">D</span>
         <span class="tag">Pharmacy</span>
         <h3><a href="dawa.html">Dawa</a></h3>
         <p>Inventory &amp; billing for pharmacies and medical stores — batch- and expiry-aware stock, dead-stock alerts, and OCR scanning of invoices &amp; prescriptions.</p>
         <ul><li>Expiry bands</li><li>OCR entry</li><li>Suppliers → sales</li><li>Analytics</li></ul>
         <a class="more" href="dawa.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">R</span>
         <span class="tag">Hospitality</span>
         <h3><a href="restel.html">Restel</a></h3>
         <p>A full hotel PMS — rooms, rates and bookings, housekeeping, front-desk billing, POS &amp; minibar, plus OTA channel sync and QR guest features.</p>
         <ul><li>PMS core</li><li>OTA sync</li><li>POS + minibar</li><li>Housekeeping</li></ul>
         <a class="more" href="restel.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">Sw</span>
         <span class="tag">Restaurant</span>
         <h3><a href="swad.html">Swad</a></h3>
         <p>A restaurant POS built around tables — live kitchen display, QR ordering from the table, and GST-ready billing with day close.</p>
         <ul><li>Table orders</li><li>Kitchen display</li><li>QR ordering</li><li>GST billing</li></ul>
         <a class="more" href="swad.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">N</span>
         <span class="tag">Diagnostics</span>
         <h3><a href="nidan.html">Nidan</a></h3>
         <p>A lab information system for pathology centres — patients, test catalogue, sample tracking and reports through to billing, with home-collection scheduling.</p>
         <ul><li>Test catalogue</li><li>Samples</li><li>Home collection</li><li>Reports</li></ul>
         <a class="more" href="nidan.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">H</span>
         <span class="tag">Hospital</span>
         <h3><a href="qmh.html">QMH</a></h3>
         <p>A hospital management system — OPD queue from appointment to billing, IPD beds &amp; wards, discharge summaries, server-side invoicing and NABH MIS.</p>
         <ul><li>OPD &amp; IPD</li><li>Beds &amp; wards</li><li>Billing</li><li>NABH MIS</li></ul>
         <a class="more" href="qmh.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">O</span>
         <span class="tag">Distribution</span>
         <h3><a href="qmo.html">QMO</a></h3>
         <p>Order &amp; inventory for stockists and distributors — a client order portal, AI order-parsing, dispatch, invoicing, reorder planning and margin tracking.</p>
         <ul><li>Order portal</li><li>AI order-parse</li><li>Dispatch</li><li>Profit tracking</li></ul>
         <a class="more" href="qmo.html">Learn more →</a>
       </div>
-      <div class="prod">
+      <div class="prod" data-r>
+        <span class="pbadge">M</span>
         <span class="tag">Manufacturing</span>
         <h3><a href="qmfg.html">QMfg</a></h3>
         <p>An ERP for small factories — BOM-driven production runs, raw-material to finished-goods inventory, job work, and full costing with P&amp;L, GST &amp; cashflow.</p>
@@ -152,17 +167,17 @@
     <p class="lead">Whichever platform you run, you get the same engineering backbone — and the same promise: software that's quick to start, safe to trust, and genuinely smart.</p>
 
     <div class="val-grid">
-      <div class="val">
+      <div class="val" data-r>
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M18 10h-1V8A5 5 0 0 0 7 8v2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zM9 8a3 3 0 0 1 6 0v2H9z"/></svg></div>
         <h3>Secure &amp; multi-tenant</h3>
         <p>Token-based authentication, role-based privileges and audit trails — with strict tenant isolation so many businesses run safely on one platform.</p>
       </div>
-      <div class="val">
+      <div class="val" data-r>
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M18 10a6 6 0 0 0-11.3-2.8A4.5 4.5 0 0 0 7 16h11a4 4 0 0 0 0-8z"/></svg></div>
         <h3>Cloud-hosted, zero servers</h3>
         <p>Everything runs on managed cloud infrastructure. Nothing to install on-site, no hardware to maintain — just open a browser, on any device.</p>
       </div>
-      <div class="val">
+      <div class="val" data-r>
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 5.4L20 8l-4 4 1 6-5-3-5 3 1-6-4-4 5.6-.6z"/></svg></div>
         <h3>AI-built, AI-powered</h3>
         <p>From OCR invoice capture to natural-language order parsing and quick-fill forms, intelligence is baked in to cut the busywork out of daily operations.</p>
@@ -221,5 +236,6 @@
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>

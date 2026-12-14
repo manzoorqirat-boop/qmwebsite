@@ -24,19 +24,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 
-<style>
-  .pp{max-width:820px;margin:0 auto;}
-  .pp h2{font-size:30px;margin:34px 0 12px;}
-  .pp h2:first-child{margin-top:0;}
-  .pp p{font-size:15.5px;line-height:1.75;color:var(--text);}
-  .pp ul.fl{list-style:none;display:grid;gap:12px;margin-top:6px;}
-  .pp ul.fl li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:14.5px;line-height:1.6;color:var(--muted);}
-  .pp ul.fl li b{color:var(--ink);}
-  .pp .price{display:inline-block;background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:12px 18px;font-size:15px;}
-  .pp .back{display:block;margin-top:30px;font-size:14px;color:var(--emerald);font-weight:600;}
-</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header>
   <div class="wrap">
@@ -60,37 +50,54 @@
 <section class="pagehead">
   <div class="hero-grid"></div>
   <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / <a href="products.html">Products</a> / Dawa</div>
     <div class="kicker" style="color:var(--gold-light);"><span class="rule"></span>Pharmacy · Retail</div>
     <h1>Dawa</h1>
     <p>Bill faster at the counter and never sell an expired strip.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="main">
   <div class="wrap">
-    <div class="pp">
-      <h2>Who it's for</h2>
-      <p>Retail pharmacies, medical stores and hospital pharmacies.</p>
-      <h2>The problem it solves</h2>
-      <p>A medical store loses money quietly: stock that expires on the shelf, slow-moving medicines nobody notices, and supplier bills typed in line by line. Dawa tracks every batch and expiry date, warns you before stock goes bad, and reads supplier invoices for you so your evenings aren&#x27;t spent on data entry.</p>
-      <h2>Key features</h2>
-      <ul class="fl">
-        <li><b>Batch and expiry tracking:</b> every strip is linked to its batch and expiry date.</li>
-        <li><b>Expiry-band alerts:</b> see what expires this month, next month and in three months, so you can return or push it in time.</li>
-        <li><b>OCR invoice and prescription capture:</b> take a photo of a supplier bill or prescription and Dawa fills in the lines.</li>
-        <li><b>Supplier to purchase order to sale:</b> raise orders, receive stock, record payments and sell, all in one flow.</li>
-        <li><b>Dead-stock detection:</b> find medicines that haven&#x27;t moved, before they expire.</li>
-        <li><b>Sales and inventory analytics:</b> know your best sellers and your margin by item.</li>
-      </ul>
-      <h2>Pricing</h2>
-      <p class="price">Ask for price</p>
-      <a href="products.html" class="back">← All products</a>
+    <div class="pd">
+      <div>
+        <h2 data-r>Who it's for</h2>
+        <p data-r>Retail pharmacies, medical stores and hospital pharmacies.</p>
+        <h2 data-r>The problem it solves</h2>
+        <p data-r>A medical store loses money quietly: stock that expires on the shelf, slow-moving medicines nobody notices, and supplier bills typed in line by line. Dawa tracks every batch and expiry date, warns you before stock goes bad, and reads supplier invoices for you so your evenings aren&#x27;t spent on data entry.</p>
+        <h2 data-r>Key features</h2>
+        <div class="fgrid">
+          <div class="fcard" data-r><span class="num">01</span><h3>Batch and expiry tracking</h3><p>Every strip is linked to its batch and expiry date.</p></div>
+          <div class="fcard" data-r><span class="num">02</span><h3>Expiry-band alerts</h3><p>See what expires this month, next month and in three months, so you can return or push it in time.</p></div>
+          <div class="fcard" data-r><span class="num">03</span><h3>OCR invoice and prescription capture</h3><p>Take a photo of a supplier bill or prescription and Dawa fills in the lines.</p></div>
+          <div class="fcard" data-r><span class="num">04</span><h3>Supplier to purchase order to sale</h3><p>Raise orders, receive stock, record payments and sell, all in one flow.</p></div>
+          <div class="fcard" data-r><span class="num">05</span><h3>Dead-stock detection</h3><p>Find medicines that haven&#x27;t moved, before they expire.</p></div>
+          <div class="fcard" data-r><span class="num">06</span><h3>Sales and inventory analytics</h3><p>Know your best sellers and your margin by item.</p></div>
+        </div>
+      </div>
+      <aside>
+        <div class="sidecard">
+          <div class="lbl">Pricing</div>
+          <div class="price">Ask for price</div>
+          <p>Bring one of your supplier bills and watch Dawa read it.</p>
+          <a href="contact.html" class="btn btn-gold">Request a demo →</a>
+          <div class="sep"></div>
+          <ul><li>Cloud-hosted, nothing to install</li><li>Role-based access</li><li>Audit trails</li></ul>
+        </div>
+      </aside>
     </div>
 
-    <div class="cta-band" style="margin-top:46px;">
-      <h2>See Dawa in action</h2>
-      <p>Bring one of your supplier bills and watch Dawa read it.</p>
-      <a href="contact.html" class="btn btn-gold">Request a demo →</a>
+    <div class="other" data-r>
+      <h2>Other QMSofts products</h2>
+      <div class="chips">
+        <a href="qmh.html">QMH</a>
+        <a href="school-os.html">QMSoft School OS</a>
+        <a href="restel.html">Restel</a>
+        <a href="swad.html">Swad</a>
+        <a href="nidan.html">Nidan</a>
+        <a href="qmo.html">QMO</a>
+        <a href="qmfg.html">QMfg</a>
+      </div>
     </div>
   </div>
 </section>
@@ -132,5 +139,6 @@
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>
